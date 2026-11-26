@@ -8,10 +8,10 @@ Date: 20 November 2026
 - Prepare for daily project development.
 
 ## Technologies I Am Focusing On
-- Python
+- Python 
 - JavaScript
 - React.js
-- SQL
+- SQL TODAY 26/11 Done with all the SQL Quries
 - LLM & RAG
 - Agentic AI
 - GEN-AI
